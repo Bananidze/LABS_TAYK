@@ -1,0 +1,7 @@
+// Ошибки в определении enum
+enum State { START = 1, RUN , STOP};
+
+int main() {
+    enum State s = START;
+    return 0;
+}

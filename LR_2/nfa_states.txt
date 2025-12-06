@@ -1,0 +1,13 @@
+q0,a=q1
+q0,a=q2
+q0,a=q3
+q1,c=q1
+q1,c=q2
+q1,k=q4
+q1,k=q5
+q2,m=q5
+q2,b=q6
+q3,e=q6
+q4,y=f0
+q5,z=f0
+q6,h=f0

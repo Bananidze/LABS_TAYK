@@ -1,0 +1,9 @@
+int main() {
+    int a = 10;
+    bool b;
+    for (int i = 0; i < a; ) {
+        if (i < a) {
+            return 1;
+        }
+    }
+}
